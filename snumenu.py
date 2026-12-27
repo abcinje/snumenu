@@ -23,7 +23,7 @@ class MenuManager:
 
         self.urls = [
             'https://snuco.snu.ac.kr/foodmenu/',
-            'https://snudorm.snu.ac.kr/foodmenu/',
+            'https://snudorm.snu.ac.kr/생활관소개/생활안내/식단/',
         ]
 
         config = config or {}
